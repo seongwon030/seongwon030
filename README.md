@@ -5,7 +5,7 @@ End-to-End로 문제를 해결하며, 분야를 가리지 않고 넘나드는 �
 
 ## Open Source
 
-- **jest**: [#16670](https://github.com/jestjs/jest/pull/16670)
+- **jest**: [#16670](https://github.com/jestjs/jest/pull/16670), [#16762](https://github.com/jestjs/jest/pull/16762#issuecomment-8087342405)
 - **sentry-javascript**: [#25639](https://github.com/getsentry/sentry-javascript/pull/25639)
 - **react-router**: [#15689](https://github.com/remix-run/react-router/pull/15689)
 - **babel-plugin-styled-components**: [#427](https://github.com/styled-components/babel-plugin-styled-components/pull/427)
