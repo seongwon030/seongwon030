@@ -1,7 +1,7 @@
 <h3>Hi 👋</h3>
 
-1에서 100까지 가는 과정을 즐깁니다.<br/>
-End-to-End로 문제를 해결하며, 분야를 가리지 않고 넘나드는 것을 지향합니다.
+Enjoys going from 0 to 100.<br/>
+Solves problems end to end, across disciplines.
 
 ## Open Source
 
