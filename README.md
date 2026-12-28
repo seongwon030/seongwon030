@@ -1,7 +1,10 @@
 <h3>Hi 👋</h3>
 
-Enjoys going from 0 to 100.<br/>
-Solves problems end to end, across disciplines.
+- End-to-end: I solve problems from start to finish.
+- No boundaries: I work across disciplines.
+- Team-driven: I bring people together to get things done.
+- Journey: I enjoy going from 0 to 100.
+
 
 ## Open Source
 
