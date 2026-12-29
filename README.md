@@ -6,7 +6,7 @@
 - Journey: I enjoy step from 0 to 100.
 
 
-## Open Source
+<h3>Open Source</h3>
 
 - **jest**: [#16670](https://github.com/jestjs/jest/pull/16670), [#16762](https://github.com/jestjs/jest/pull/16762#issuecomment-8087342405), [#16822](https://github.com/jestjs/jest/pull/16822)
 - **sentry-javascript**: [#25639](https://github.com/getsentry/sentry-javascript/pull/25639)
