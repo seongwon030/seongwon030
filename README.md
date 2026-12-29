@@ -3,7 +3,7 @@
 - End-to-end: I solve problems from start to finish.
 - No boundaries: I work across disciplines.
 - Team-driven: I bring people together to get things done.
-- Journey: I enjoy going from 0 to 100.
+- Journey: I enjoy step from 0 to 100.
 
 
 ## Open Source
